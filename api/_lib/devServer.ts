@@ -1,7 +1,7 @@
 // Servidor solo para desarrollo local: sirve los mismos handlers que las Vercel Functions.
 import { createServer } from 'node:http';
-import submissions from '../submissions';
-import ventureSubmissions from '../venture-submissions';
+import submissions from '../_entries/submissions';
+import ventureSubmissions from '../_entries/venture-submissions';
 
 const PORT = Number(process.env.API_PORT ?? 3001);
 

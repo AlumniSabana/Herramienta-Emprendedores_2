@@ -15,7 +15,7 @@ Especificaciones, planes y tareas: [`specs/001-diagnostico-perfil-emprendedor/`]
 |---|---|
 | `packages/core` | Puntaje, validaciones (correo, registro, códigos), esquemas y el contenido en JSON (`content/`). Lo usan la web y la API. |
 | `apps/web` | Frontend React + Vite + TypeScript + Tailwind + React Router. |
-| `api/` | Vercel Functions `POST /api/submissions` (perfil emprendedor) y `POST /api/venture-submissions` (diagnóstico de emprendimiento); lógica en `api/_lib/`. |
+| `api/` | Vercel Functions `POST /api/submissions` (perfil emprendedor) y `POST /api/venture-submissions` (diagnóstico de emprendimiento); lógica en `api/_lib/`; el código fuente está en `api/_entries/` y `npm run build:api` genera los `api/*.js` empaquetados que Vercel ejecuta (se regeneran en cada `npm run build`; súbelos a git si cambias `api/`). |
 | `supabase/` | Migraciones SQL de las tablas de resultados y verificación de RLS. |
 | `tools/` | `extract-content.py` y `extract-venture.py`: pasaron los Excel a JSON (una sola vez). |
 
