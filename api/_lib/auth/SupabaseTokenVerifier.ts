@@ -5,7 +5,8 @@ import type { TokenVerifier } from './TokenVerifier';
 export class SupabaseTokenVerifier implements TokenVerifier {
   private readonly client;
 
-  constructor(url: string, publishableKey: string) {
+  constructor(url: string | undefined, publishableKey: string | undefined) {
+    if (!url || !publishableKey) throw new Error('Faltan SUPABASE_URL y SUPABASE_PUBLISHABLE_KEY en el servidor.');
     this.client = createClient(url, publishableKey, { auth: { persistSession: false, autoRefreshToken: false } });
   }
 
