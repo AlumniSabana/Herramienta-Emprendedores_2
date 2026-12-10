@@ -11,6 +11,7 @@
     "@emprendedor/core": "*",
     "@fontsource-variable/libre-franklin": "^5.3.0",
     "@fontsource-variable/playfair-display": "^5.3.0",
+    "@supabase/supabase-js": "^2.120.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router": "^7.18.7"
